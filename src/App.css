@@ -7,6 +7,14 @@
   --form-text-color: #555;
   --footer-text-color: #888;
 }
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+html {
+  scroll-behavior: smooth;
+}
 
 [data-theme='dark'] {
   --background-color: #222;
@@ -29,6 +37,10 @@ body {
   display: flex;
   flex-direction: column;
   gap: 60px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 
 h1,

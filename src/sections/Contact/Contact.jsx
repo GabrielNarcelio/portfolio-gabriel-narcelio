@@ -40,7 +40,7 @@ function Contact() {
   return (
     <section id="contact" className={styles.container}>
       <h1 className="sectionTitle">Contato</h1>
-      <form action="" onSubmit={sendEmail}>
+      <form  onSubmit={sendEmail}>
         <div className={styles.formGroup}>
           <label htmlFor="name" hidden>
             Nome

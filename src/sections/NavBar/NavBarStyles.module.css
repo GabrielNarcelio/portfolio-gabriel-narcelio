@@ -1,0 +1,52 @@
+/* Tema padrão (escuro) */
+:root {
+  --background-color: #1a1a1a;
+  --text-color: #fff;
+  --hover-color: #00bcd4;
+}
+
+/* Tema claro */
+[data-theme="light"] {
+  --background-color: #fff;
+  --text-color: #000;
+  --hover-color: #007acc;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0; /* Adicionado para garantir alinhamento */
+  right: 0; /* Adicionado para garantir alinhamento */
+  width: 100%;
+  display: flex; /* Novo */
+  justify-content: center; /* Novo */
+  background-color: var(--background-color);
+  padding: 20px 0; /* Alterado para remover padding lateral */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* Reduzido para melhor visualização */
+  margin: 0;
+  padding: 0;
+  width: auto; /* Novo */
+}
+
+.navList li {
+  margin: 0;
+}
+
+.navList a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.navList a:hover {
+  color: var(--hover-color);
+}
