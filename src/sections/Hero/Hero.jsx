@@ -62,8 +62,8 @@ function Hero() {
           </a>
         </span>
         <p className={styles.description}>
-          Com uma paixão por desenvolver aplicativos web modernos para empresas
-          e comércios.
+          Estudante de analise e desenvolvimento de sistemas,apaixonado por tecnologia e
+          desenvolvimento web.
         </p>
         <a href={CV} download>
           <button className="hover">Currículo</button>

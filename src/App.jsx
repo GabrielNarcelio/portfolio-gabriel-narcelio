@@ -5,6 +5,8 @@ import Hero from './sections/Hero/Hero';
 import NavBar from './sections/NavBar/NavBar';
 import Projects from './sections/Projects/Projects';
 import Skills from './sections/Skills/Skills';
+import Sobre from './sections/Sobre/Sobre';
+
 
 function App() {
   return (
@@ -13,6 +15,7 @@ function App() {
       <Hero />
       <Projects />
       <Skills />
+      <Sobre />
       <Contact />
       <Footer />
     </>

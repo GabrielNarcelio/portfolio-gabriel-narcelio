@@ -82,6 +82,11 @@ p {
   margin-bottom: 30px;
 }
 
+
+
+section {
+  margin: 80px 0; /* Adiciona espaçamento superior e inferior */
+}
 .hover {
   cursor: pointer;
 }
@@ -104,6 +109,11 @@ p {
   .sectionTitle {
     margin-bottom: 60px;
   }
+  @media (min-width: 1200px) {
+  #contact {
+    max-width: 60vw; /* Reduz a largura máxima em telas maiores */
+  }
+}
 
   @media (width >= 1400px) {
     #root {
