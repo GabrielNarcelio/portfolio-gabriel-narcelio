@@ -34,13 +34,13 @@ const NavBar = () => {
             </a>
           </li>
           <li>
-            <a href="#contact" onClick={(e) => handleScroll(e, '#contact')}>
-              Contato
+            <a href="#sobre" onClick={(e) => handleScroll(e, '#sobre')}>
+              Sobre
             </a>
           </li>
           <li>
-            <a href="#sobre" onClick={(e) => handleScroll(e, '#sobre')}>
-              Sobre
+            <a href="#contact" onClick={(e) => handleScroll(e, '#contact')}>
+              Contato
             </a>
           </li>
         </ul>

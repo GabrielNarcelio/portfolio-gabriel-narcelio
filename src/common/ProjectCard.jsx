@@ -1,14 +1,24 @@
+import { memo } from 'react';
 import PropTypes from "prop-types";
 
-function ProjectCard({ src, link, h3, p }) {
+const ProjectCard = memo(({ src, link, h3, p }) => {
   return (
-    <a href={link} target="_blank">
-      <img className="hover" src={src} alt={`${h3} logo`} />
+    <a href={link} target="_blank" rel="noopener noreferrer">
+      <img 
+        className="hover" 
+        src={src} 
+        alt={`${h3} logo`}
+        loading="lazy"
+        width="300"
+        height="200"
+      />
       <h3>{h3}</h3>
       <p>{p}</p>
     </a>
   );
-}
+});
+
+ProjectCard.displayName = 'ProjectCard';
 
 ProjectCard.propTypes = {
   src: PropTypes.string.isRequired,

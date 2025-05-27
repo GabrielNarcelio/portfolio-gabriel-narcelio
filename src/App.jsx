@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import './App.css';
 import Contact from './sections/Contact/Contact';
 import Footer from './sections/Footer/Footer';
@@ -9,6 +10,38 @@ import Sobre from './sections/Sobre/Sobre';
 
 
 function App() {
+  useEffect(() => {
+    // Limpa o cache quando o componente é montado
+    if ('caches' in window) {
+      caches.keys().then((names) => {
+        names.forEach((name) => {
+          caches.delete(name);
+        });
+      });
+    }
+
+    // Limpa o localStorage exceto tema
+    Object.keys(localStorage).forEach((key) => {
+      if (key !== 'theme') {
+        localStorage.removeItem(key);
+      }
+    });
+
+    return () => {
+      // Limpa listeners e recursos ao desmontar
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
+
+  // Otimiza o scroll
+  const handleScroll = () => {
+    requestAnimationFrame(() => {
+      // Seu código de scroll aqui
+    });
+  };
+
+  window.addEventListener('scroll', handleScroll, { passive: true });
+
   return (
     <>
       <NavBar />
