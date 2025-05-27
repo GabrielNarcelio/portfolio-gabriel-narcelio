@@ -1,7 +1,7 @@
 import styles from "./ProjectsStyles.module.css";
 import forecast from "../../assets/projects/forecast.jpg";
 import reactSpaceX from "../../assets/projects/reactSpaceX.jpg";
-import gymdeev from "../../assets/projects/gymdeev.jpg";
+import gymdeev from "../../assets/projects/inComing.jpg";
 import ProjectCard from "../../common/ProjectCard";
 
 function Projects() {
@@ -25,6 +25,7 @@ function Projects() {
           h3="Star Launch"
           p="Dashboard de lançamentos da SpaceX usando API REST"
         />
+        
         <ProjectCard
           src={gymdeev}
           link="https://github.com/Ade-mir/company-landing-page-2"

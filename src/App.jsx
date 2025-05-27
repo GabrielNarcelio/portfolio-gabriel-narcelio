@@ -36,7 +36,8 @@ function App() {
   // Otimiza o scroll
   const handleScroll = () => {
     requestAnimationFrame(() => {
-      // Seu código de scroll aqui
+      const scrolled = window.scrollY;
+      document.body.style.setProperty('--scroll', scrolled);
     });
   };
 

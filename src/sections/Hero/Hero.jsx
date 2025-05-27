@@ -65,7 +65,8 @@ function Hero() {
           Estudante de analise e desenvolvimento de sistemas,apaixonado por tecnologia e
           desenvolvimento web.
         </p>
-        <a href={CV} download>
+        <a href="https://flowcv.com/resume/7usqhntchq"
+        target="_blank" download>
           <button className="hover">Currículo</button>
         </a>
       </div>

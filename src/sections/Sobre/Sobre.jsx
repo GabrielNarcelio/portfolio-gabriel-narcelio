@@ -13,7 +13,8 @@ function Sobre() {
         <div className={styles.bioContainer}>
           <div className={styles.bio}>
             <p>
-              Sou um estudante de desenvolvimento web entusiasmado em construir 
+              Sou um estudante de Analise e Desenvolvimento de Sistema atraves da UNIUBE,
+              entusiasmado em construir 
               soluções criativas. Atualmente estou focado em aprender React, 
               JavaScript e outras tecnologias modernas, sempre buscando expandir 
               meus conhecimentos na área de desenvolvimento.
