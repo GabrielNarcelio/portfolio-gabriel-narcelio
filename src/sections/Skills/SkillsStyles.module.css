@@ -31,6 +31,13 @@ hr {
   margin: 30px auto;
 }
 
+.btn, 
+input[type='submit'] {
+  width: 200px;
+  min-height: 44px;
+  /* ...restante do seu código... */
+}
+
 @media (width >= 800px) {
   .skillList {
     max-width: fit-content;
@@ -44,4 +51,10 @@ hr {
   hr {
     width: 300px;
   }
+}
+
+.formGroup label.required::after {
+  content: '*';
+  color: #39FF14;
+  margin-left: 3px;
 }

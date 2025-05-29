@@ -8,7 +8,6 @@ import githubLight from "../../assets/github-light.svg";
 import githubDark from "../../assets/github-dark.svg";
 import linkedinLight from "../../assets/linkedin-light.svg";
 import linkedinDark from "../../assets/linkedin-dark.svg";
-import CV from "../../assets/cv.pdf";
 import { useTheme } from "../../common/ThemeContext";
 
 function Hero() {
@@ -62,12 +61,15 @@ function Hero() {
           </a>
         </span>
         <p className={styles.description}>
-          Estudante de analise e desenvolvimento de sistemas,apaixonado por tecnologia e
-          desenvolvimento web.
+        Estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e desenvolvimento web.
         </p>
-        <a href="https://flowcv.com/resume/7usqhntchq"
-        target="_blank" download>
-          <button className="hover">Currículo</button>
+        <a 
+          href="https://flowcv.com/resume/7usqhntchq"
+          target="_blank" 
+          rel="noopener noreferrer"
+          aria-label="Baixar currículo em PDF"
+        >
+          <button className="hover"> Baixar Currículo</button>
         </a>
       </div>
     </section>

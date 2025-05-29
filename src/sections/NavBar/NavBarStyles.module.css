@@ -74,17 +74,42 @@
 }
 
 .navList a:hover::after {
-  width: 100%;
+    width: 100%;
+}
+
+/* Focus para acessibilidade */
+.navList a:focus {
+  outline: 2px solid var(--hover-color);
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 /* Media queries para responsividade */
 @media (max-width: 768px) {
+  .navbar {
+    padding: 0 1rem;
+  }
+  
   .navList {
     gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
   }
   
   .navList a {
     font-size: 1rem;
+    padding: 0.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navList {
+    gap: 1rem;
+  }
+  
+  .navList a {
+    font-size: 0.9rem;
+    padding: 0.3rem;
   }
 }
 

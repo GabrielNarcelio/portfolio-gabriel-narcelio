@@ -28,8 +28,8 @@ form {
 }
 
 /* Inputs e Textarea */
-input:not([type='submit']),
-textarea {
+.formGroup input,
+.formGroup textarea {
   width: 100%;
   padding: 7px;
   border: 2px solid #8257E5;
@@ -38,54 +38,65 @@ textarea {
   color: var(--text-color);
   font-size: 1rem;
   transition: all 0.3s ease;
+  box-sizing: border-box;
 }
 
-textarea {
+.formGroup textarea {
   min-height: 145px;
   resize: vertical;
 }
 
 /* Estados de Foco */
-input:focus,
-textarea:focus {
+.formGroup input:focus,
+.formGroup textarea:focus {
   outline: none;
   border-color: #39FF14;
   box-shadow: 0 0 10px rgba(57, 255, 20, 0.2);
 }
 
+.formGroup input:focus + label,
+.formGroup textarea:focus + label {
+  color: #39FF14;
+}
+
 /* Botão de Envio */
+.btn, 
 input[type='submit'] {
   width: 200px;
   padding: 7px 24px;
-  margin: 15px auto;
+  margin: 15px auto 0 auto;
   background: linear-gradient(45deg, #8257E5, #39FF14);
-  color: var(--btn-text-color);
+  color: var(--btn-text-color, #fff);
   border: none;
   border-radius: 20px;
   font-size: 1.1rem;
   font-weight: bold;
   cursor: pointer;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: block;
 }
 
+.btn:hover:not(:disabled),
 input[type='submit']:hover {
   transform: translateY(-2px);
   box-shadow: 0 5px 15px rgba(130, 87, 229, 0.4);
 }
 
+.btn:active,
 input[type='submit']:active {
   transform: translateY(1px);
 }
 
 /* Placeholder */
-::placeholder {
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
   color: var(--text-color);
   opacity: 0.7;
   transition: opacity 0.3s ease;
 }
 
-input:focus::placeholder,
-textarea:focus::placeholder {
+.formGroup input:focus::placeholder,
+.formGroup textarea:focus::placeholder {
   opacity: 0.4;
 }
 
@@ -110,6 +121,7 @@ textarea:focus::placeholder {
     margin: 0.8rem auto;
   }
 
+  .btn,
   input[type='submit'] {
     width: 180px;
     font-size: 1rem;
@@ -131,15 +143,67 @@ textarea:focus::placeholder {
     gap: 0.8rem;
   }
 
-  input:not([type='submit']),
-  textarea {
+  .formGroup input,
+  .formGroup textarea {
     padding: 5px;
     font-size: 0.9rem;
   }
 
+  .btn,
   input[type='submit'] {
     width: 150px;
     padding: 5px 20px;
     font-size: 0.9rem;
   }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+}
+
+.formGroup label {
+  font-size: 1.05rem;
+  color: var(--text-color);
+  margin-bottom: 6px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-align: left;
+  transition: color 0.2s;
+  cursor: pointer;
+  user-select: none;
+  /* Se quiser destacar o label obrigatório, pode usar: */
+  /* &::after { content: '*'; color: #39FF14; margin-left: 3px; } */
+}
+
+.error {
+  color: #e63946;
+  font-size: 0.95rem;
+  margin-top: 2px;
+  margin-bottom: 2px;
+  display: block;
+  text-align: left;
+}
+
+.feedback {
+  margin: 1rem auto;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.feedback.success {
+  background: linear-gradient(90deg, #39FF14 10%, #8257E5 90%);
+  color: #222;
+}
+
+.feedback.error {
+  background: #e63946;
+  color: #fff;
 }

@@ -105,3 +105,37 @@
     }
   }
 }
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    min-height: 100dvh;
+    padding: 20px 10px;
+  }
+
+  .hero {
+    max-width: 140px;
+    width: 140px;
+  }
+
+  .description {
+    font-size: 1rem;
+    max-width: 90vw;
+  }
+
+  .info {
+    gap: 15px;
+  }
+
+  button {
+    width: 100%;
+    min-width: 120px;
+    font-size: 1rem;
+  }
+
+  span {
+    gap: 15px;
+  }
+}

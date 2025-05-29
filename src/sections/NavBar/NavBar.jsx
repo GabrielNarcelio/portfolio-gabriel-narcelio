@@ -1,4 +1,3 @@
-
 import styles from './NavBarStyles.module.css';
 
 const NavBar = () => {
@@ -6,7 +5,8 @@ const NavBar = () => {
     event.preventDefault();
     const section = document.querySelector(sectionId);
     if (section) {
-      const offset = section.offsetTop - (window.innerHeight - section.offsetHeight) / 2;
+      const navbarHeight = 60; // altura fixa da navbar
+      const offset = section.getBoundingClientRect().top + window.pageYOffset - navbarHeight - 10; // 10px de margem opcional
       window.scrollTo({
         top: offset,
         behavior: 'smooth',
