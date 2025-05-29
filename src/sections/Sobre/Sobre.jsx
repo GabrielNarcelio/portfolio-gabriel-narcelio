@@ -17,10 +17,10 @@ function Sobre() {
             </p>
             <p>
                         Minha trajetória inclui:
-            ✅ Desenvolvimento de aplicações web responsivas com layouts adaptáveis
-            ✅ Integração com APIs RESTful e manipulação de dados dinâmicos
-            ✅ Criação de interfaces interativas com foco em experiência do usuário
-            ✅ Controle de versão (Git/GitHub) e trabalho em equipe com metodologias ágeis
+            <br />✅ Desenvolvimento de aplicações web responsivas com layouts adaptáveis
+            <br />✅ Integração com APIs RESTful e manipulação de dados dinâmicos
+            <br />✅ Criação de interfaces interativas com foco em experiência do usuário
+            <br />✅ Controle de versão (Git/GitHub) e trabalho em equipe com metodologias ágeis
                         </p>
                         <p>
                         Minha mentalidade:
