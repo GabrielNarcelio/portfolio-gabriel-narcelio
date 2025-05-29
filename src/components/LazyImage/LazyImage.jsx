@@ -1,5 +1,6 @@
 
 import { useState, useRef, useEffect } from 'react';
+import PropTypes from 'prop-types';
 import styles from './LazyImageStyles.module.css';
 
 const LazyImage = ({ src, alt, className, placeholder = '/public/favIcon.png' }) => {
@@ -49,6 +50,12 @@ const LazyImage = ({ src, alt, className, placeholder = '/public/favIcon.png' })
       )}
     </div>
   );
+};
+LazyImage.propTypes = {
+  src: PropTypes.string.isRequired,
+  alt: PropTypes.string.isRequired,
+  className: PropTypes.string,
+  placeholder: PropTypes.string
 };
 
 export default LazyImage;

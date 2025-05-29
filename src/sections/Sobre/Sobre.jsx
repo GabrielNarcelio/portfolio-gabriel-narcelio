@@ -13,24 +13,18 @@ function Sobre() {
         <div className={styles.bioContainer}>
           <div className={styles.bio}>
             <p>
-              Sou estudante de Análise e Desenvolvimento de Sistemas pela UNIUBE,
-              entusiasmado em construir soluções criativas e inovadoras. Atualmente 
-              estou focado em aprofundar meus conhecimentos em React, JavaScript e 
-              outras tecnologias modernas do desenvolvimento web, sempre buscando 
-              expandir minhas habilidades técnicas.
+            Sou estudante de Análise e Desenvolvimento de Sistemas pela UNIUBE, com paixão por desenvolver soluções tecnológicas criativas e impactantes. Especializo-me em desenvolvimento front-end moderno, com foco em React, JavaScript e ecossistema web, buscando constantemente expandir meu conhecimento em arquiteturas escaláveis e UX performático.
             </p>
             <p>
-              Durante minha jornada acadêmica, desenvolvi diversos projetos práticos 
-              que incluem aplicações web responsivas, integrações com APIs REST, 
-              interfaces interativas e sistemas completos. Tenho experiência com 
-              versionamento de código, metodologias ágeis e estou sempre ansioso 
-              para aplicar minhas habilidades em desafios reais do mercado.
-            </p>
-            <p>
-              Minha paixão por tecnologia me motiva a estar sempre aprendendo e 
-              me mantendo atualizado com as tendências do desenvolvimento. Acredito 
-              que a programação é uma ferramenta poderosa para transformar ideias 
-              em soluções tangíveis que impactam positivamente a vida das pessoas.
+                        Minha trajetória inclui:
+            ✅ Desenvolvimento de aplicações web responsivas com layouts adaptáveis
+            ✅ Integração com APIs RESTful e manipulação de dados dinâmicos
+            ✅ Criação de interfaces interativas com foco em experiência do usuário
+            ✅ Controle de versão (Git/GitHub) e trabalho em equipe com metodologias ágeis
+                        </p>
+                        <p>
+                        Minha mentalidade:
+                        Acredito no poder transformador da programação para resolver problemas reais. Mantenho-me atualizado com as últimas tendências do setor, combinando rigor técnico com criatividade na solução de desafios. Estou pronto para contribuir com projetos inovadores que unam código limpo e impacto social.
             </p>
           </div>
         </div>
