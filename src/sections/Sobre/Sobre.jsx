@@ -13,18 +13,29 @@ function Sobre() {
         <div className={styles.bioContainer}>
           <div className={styles.bio}>
             <p>
-            Sou estudante de Análise e Desenvolvimento de Sistemas pela UNIUBE, com paixão por desenvolver soluções tecnológicas criativas e impactantes. Especializo-me em desenvolvimento front-end moderno, com foco em React, JavaScript e ecossistema web, buscando constantemente expandir meu conhecimento em arquiteturas escaláveis e UX performático.
+              Sou estudante de Análise e Desenvolvimento de Sistemas
+              pela UNIUBE, em transição para Qualidade de Software (QA).
+              Minha experiência com desenvolvimento front-end — React,
+              JavaScript e APIs RESTful — me dá base técnica para
+              entender o comportamento das aplicações por dentro e
+              identificar falhas com mais precisão do que alguém
+              sem background técnico.
             </p>
             <p>
-                        Minha trajetória inclui:
-            <br />✅ Desenvolvimento de aplicações web responsivas com layouts adaptáveis
-            <br />✅ Integração com APIs RESTful e manipulação de dados dinâmicos
-            <br />✅ Criação de interfaces interativas com foco em experiência do usuário
-            <br />✅ Controle de versão (Git/GitHub) e trabalho em equipe com metodologias ágeis
-                        </p>
-                        <p>
-                        Minha mentalidade:
-                        Acredito no poder transformador da programação para resolver problemas reais. Mantenho-me atualizado com as últimas tendências do setor, combinando rigor técnico com criatividade na solução de desafios. Estou pronto para contribuir com projetos inovadores que unam código limpo e impacto social.
+              Minha trajetória inclui:
+              <br />✅ Análise de requisitos e definição de critérios de aceite
+              <br />✅ Criação de casos de teste para interfaces web e APIs REST
+              <br />✅ Conhecimento do ciclo de desenvolvimento (Git, metodologias ágeis)
+              <br />✅ Visão de UX aplicada à validação da experiência do usuário
+              <br />✅ Entendimento de como o front-end consome APIs — facilita testes end-to-end
+            </p>
+            <p>
+              Minha mentalidade:
+              Acredito que qualidade não é uma etapa —
+              é uma mentalidade que permeia todo o ciclo de desenvolvimento.
+              Estou buscando minha primeira oportunidade em QA para contribuir
+              com times que levam a sério a entrega de software confiável e
+              sem regressões.
             </p>
           </div>
         </div>

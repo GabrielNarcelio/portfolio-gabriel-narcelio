@@ -42,7 +42,7 @@ function Hero() {
             Narcelio {"/>"}
           </span>
         </h1>
-        <h2>Front-end Developer</h2>
+        <h2>QA Engineer | Analista de Qualidade de Software</h2>
         <span>
           <a
             href="https://x.com/GNarcelioR?t=B2vayCiCHarmFBsTubjBSQ&s=08 "
@@ -61,7 +61,10 @@ function Hero() {
           </a>
         </span>
         <p className={styles.description}>
-        Estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e desenvolvimento web.
+          Estudante de Análise e Desenvolvimento de Sistemas,
+          em transição para QA. Meu background em front-end
+          me dá visão privilegiada do comportamento real das
+          aplicações — sei onde os bugs se escondem.
         </p>
         <a 
           href="https://flowcv.com/resume/7usqhntchq"

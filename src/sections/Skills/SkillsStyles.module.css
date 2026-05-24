@@ -3,13 +3,26 @@
   flex-direction: column;
   text-align: center;
 
-  span {
+  .group {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .groupTitle {
+    font-family: 'Rubik', sans-serif;
+    font-size: 18px;
+    color: var(--text-color);
+    letter-spacing: 0.04em;
+  }
+
+  :global(.skillItem) {
     display: flex;
     align-items: center;
     gap: 5px;
   }
 
-  img {
+  :global(.skillItem) img {
     width: 20px;
   }
 }
@@ -39,6 +52,10 @@ input[type='submit'] {
 }
 
 @media (width >= 800px) {
+  .groupTitle {
+    font-size: 22px;
+  }
+
   .skillList {
     max-width: fit-content;
     gap: 30px;
