@@ -3,14 +3,12 @@ import PropTypes from "prop-types";
 
 const ProjectCard = memo(({ src, link, h3, p }) => {
   return (
-    <a href={link} target="_blank" rel="noopener noreferrer">
-      <img 
-        className="hover" 
-        src={src} 
+    <a href={link} target="_blank" rel="noopener noreferrer" style={{ display: 'block' }}>
+      <img
+        className="hover"
+        src={src}
         alt={`${h3} logo`}
         loading="lazy"
-        width="300"
-        height="200"
       />
       <h3>{h3}</h3>
       <p>{p}</p>

@@ -1,0 +1,42 @@
+:root{
+  --bg: var(--background-color);
+}
+.container{
+  min-height: 100vh;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  padding:80px 20px 40px;
+  align-items:center;
+  background: var(--bg);
+}
+.controls{
+  width:100%;
+  max-width:900px;
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+}
+.download{
+  background:var(--btn-color);
+  color:var(--btn-text-color);
+  border:none;
+  padding:10px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+.back{
+  color:var(--text-color);
+  align-self:center;
+  text-decoration:none;
+}
+.viewer{
+  width:100%;
+  max-width:900px;
+  height:80vh;
+  box-shadow:0 6px 20px rgba(0,0,0,0.3);
+}
+.viewer iframe{
+  width:100%;
+  height:100%;
+}

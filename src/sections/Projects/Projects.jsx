@@ -1,7 +1,7 @@
 import styles from "./ProjectsStyles.module.css";
 import forecast from "../../assets/projects/forecast.jpg";
 import reactSpaceX from "../../assets/projects/reactSpaceX.jpg";
-import qaPlan from "../../assets/projects/inComing.jpg";
+import qaPlan from "../../assets/projects/QA Plan.png";
 import ProjectCard from "../../common/ProjectCard";
 
 function Projects() {
@@ -13,25 +13,32 @@ function Projects() {
         <span className={styles.titleAccent}>/&gt;</span>
       </h1>
       <div className={styles.projectsContainer}>
-        <ProjectCard
-          src={forecast}
-          link="https://react-tempozenjs.netlify.app/"
-          h3="React Forecast"
-          p="Aplicação web de previsão do tempo em React. Elaborei casos de teste para os fluxos principais: busca por cidade, exibição de dados da API e responsividade mobile."
-        />
-        <ProjectCard
-          src={reactSpaceX}
-          link="https://starlaunch.netlify.app/"
-          h3="Star Launch"
-          p="Aplicação web desenvolvida em React com consumo de API externa. Documentei os critérios de aceite e cenários de teste para validação dos dados retornados pela API."
-        />
-        
-        <ProjectCard
-          src={qaPlan}
-          link="https://github.com/GabrielNarcelio/qa-test-plan-react-forecast"
-          h3="QA Test Plan — React Forecast"
-          p="Plano de testes completo para o React Forecast: casos de teste funcionais, relatório de bugs com severidade e scripts automatizados com Cypress."
-        />
+        <div className={styles.projectCard}>
+          <ProjectCard
+            src={forecast}
+            link="https://react-tempozenjs.netlify.app/"
+            h3="ClimaZen Forecast"
+            p="Aplicação web de previsão do tempo em React, pensada para consultas rápidas por cidade, exibição clara dos dados da API e experiência responsiva."
+          />
+        </div>
+
+        <div className={styles.projectCard}>
+          <ProjectCard
+            src={reactSpaceX}
+            link="https://starlaunch.netlify.app/"
+            h3="Star Launch Mission Control"
+            p="Aplicação web em React com consumo de API externa, combinando uma navegação limpa com uma apresentação visual mais imersiva."
+          />
+        </div>
+
+        <div className={styles.projectCard}>
+          <ProjectCard
+            src={qaPlan}
+            link="https://github.com/GabrielNarcelio/qa-test-plan-react-forecast"
+            h3="QA Test Plan"
+            p="Plano de QA completo com cenários funcionais, relatório de bugs e automação com Cypress para validar o projeto."
+          />
+        </div>
       </div>
     </section>
   );

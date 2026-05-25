@@ -2,8 +2,7 @@ import styles from "./HeroStyles.module.css";
 import heroImg from "../../assets/Profille.jpg";
 import sun from "../../assets/sun.svg";
 import moon from "../../assets/moon.svg";
-import twitterLight from "../../assets/twitter-light.svg";
-import twitterDark from "../../assets/twitter-dark.svg";
+// removed twitter icons per request
 import githubLight from "../../assets/github-light.svg";
 import githubDark from "../../assets/github-dark.svg";
 import linkedinLight from "../../assets/linkedin-light.svg";
@@ -14,7 +13,7 @@ function Hero() {
   const { theme, toggleTheme } = useTheme();
 
   const themeIcon = theme === "light" ? sun : moon;
-  const twitterIcon = theme === "light" ? twitterLight : twitterDark;
+  // twitter removed
   const githubIcon = theme === "light" ? githubLight : githubDark;
   const linkedinIcon = theme === "light" ? linkedinLight : linkedinDark;
 
@@ -44,12 +43,6 @@ function Hero() {
         </h1>
         <h2>QA Engineer | Analista de Qualidade de Software</h2>
         <span>
-          <a
-            href="https://x.com/GNarcelioR?t=B2vayCiCHarmFBsTubjBSQ&s=08 "
-            target="_blank"
-          >
-            <img src={twitterIcon} alt="Twitter icon" />
-          </a>
           <a href="https://github.com/GabrielNarcelio" target="_blank">
             <img src={githubIcon} alt="Github icon" />
           </a>
@@ -66,9 +59,9 @@ function Hero() {
           me dá visão privilegiada do comportamento real das
           aplicações — sei onde os bugs se escondem.
         </p>
-        <a 
-          href="https://flowcv.com/resume/7usqhntchq"
-          target="_blank" 
+        <a
+          href="https://github.com/GabrielNarcelio/Curriculo/blob/main/Gabriel_Narcelio_QA.pdf"
+          target="_blank"
           rel="noopener noreferrer"
           aria-label="Baixar currículo em PDF"
         >
