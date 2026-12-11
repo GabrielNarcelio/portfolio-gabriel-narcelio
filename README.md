@@ -1,8 +1,35 @@
-# React + Vite
+# Portfólio — Gabriel Narcelio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio pessoal de Gabriel Narcelio, com projetos e formulário de contato via EmailJS.
 
-Currently, two official plugins are available:
+## Tecnologias
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 18
+- Vite
+- React Router
+- EmailJS
+
+## Como rodar
+
+```bash
+npm install
+npm run dev
+```
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+Para pré-visualizar a versão de produção:
+
+```bash
+npm run preview
+```
+
+## Estrutura
+
+- `src/` — código-fonte do site
+- `public/` — arquivos públicos
+- `qa-test-plan-react-forecast/` — plano de testes de QA do aplicativo de previsão do tempo
